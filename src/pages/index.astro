@@ -11,16 +11,11 @@ const title = "Home Page";
 	<p>Momento actual: {new Date().toLocaleTimeString()}</p>
 	<p id="current-time">Momento actual real:</p>
 
-	<footer>Año: 2024</footer>
 	<script>
 		// Client only
-		const footer = document.querySelector("footer") as HTMLElement;
 		const currentTimeParagraph = document.querySelector(
 			"#current-time",
 		) as HTMLParagraphElement;
-
-		const currentYear: number = new Date().getFullYear();
-		footer.innerText = `Año: ${currentYear}`;
 
 		currentTimeParagraph.innerText = `Momenot actual real: ${new Date().toLocaleTimeString()}`;
 	</script>
